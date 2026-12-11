@@ -216,9 +216,9 @@ Various frontend projects and clones created to strengthen my JavaScript, React 
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&border_radius=15" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Gauravsingh217&show_icons=true&theme=tokyonight&hide_border=true&border_radius=15" height="180"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&border_radius=15" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gauravsingh217&layout=compact&theme=tokyonight&hide_border=true&border_radius=15" height="180"/>
 
 </p>
 
@@ -228,7 +228,7 @@ Various frontend projects and clones created to strengthen my JavaScript, React 
 
 <p align="center">
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&border_radius=15" />
+<img src="https://streak-stats.demolab.com?user=Gauravsingh217&theme=tokyonight&hide_border=true&border_radius=15" />
 
 </p>
 
@@ -238,7 +238,7 @@ Various frontend projects and clones created to strengthen my JavaScript, React 
 
 <p align="center">
 
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg" />
+<img src="https://raw.githubusercontent.com/Gauravsingh217/Gauravsingh217/output/github-contribution-grid-snake.svg" />
 
 </p>
 
@@ -369,7 +369,7 @@ Software Engineer 💻
 
 <p align="center">
 
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/Gauravsingh217">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
