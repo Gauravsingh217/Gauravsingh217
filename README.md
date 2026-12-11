@@ -1,5 +1,4 @@
 
-
 <!-- ======================= HEADER ======================= -->
 
 <h1 align="center">
@@ -11,11 +10,11 @@
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full-Stack+Developer+%F0%9F%92%BB;React.js+Developer+%E2%9A%9B%EF%B8%8F;Building+Modern+Web+Applications+%F0%9F%9A%80;Always+Learning+Something+New+%F0%9F%8C%B1;Turning+Ideas+Into+Code+%F0%9F%A7%A0" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full-Stack+Developer+%F0%9F%92%BB;React.js+Developer+%E2%9A%9B%EF%B8%8F;Building+Modern+Web+Applications+%F0%9F%9A%80;Always+Learning+Something+New+%F0%9F%8C%B1;Turning+Ideas+Into+Code+%F0%9F%A7%A0" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
+  <img src="https://komarev.com/ghpvc/?username=Gauravsingh217&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
@@ -76,63 +75,60 @@ I'm a passionate **Full-Stack Developer** who loves creating modern, responsive 
 
 ---
 
-# 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
 ### 🎨 Frontend
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" alt="Frontend Skills" />
 </p>
 
 ### ⚙️ Backend
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend Skills" />
 </p>
 
 ### 🗄️ Databases
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb" />
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb" alt="Database Skills" />
 </p>
 
 ### ☕ Programming & Learning
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python" />
+  <img src="https://skillicons.dev/icons?i=java,python,cpp" alt="Programming Languages" />
 </p>
 
 ### 🔧 Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Developer Tools" />
 </p>
 
 ---
 
-# 🚀 Featured Projects
+## 🚀 Featured Projects
 
 <table>
 <tr>
-
 <td width="50%">
 
 <h3 align="center">🩸 LifeLink</h3>
 
-<p align="center">
-  Blood & Organ Donation Network
-</p>
+<p align="center">Blood & Organ Donation Network</p>
 
 <p>
 A full-stack platform designed to connect donors with people who need blood or organ donations.
 </p>
 
 <p align="center">
-
-`React.js` `Node.js` `Express.js`
-
-`MongoDB` `Tailwind CSS`
-
+  <code>React.js</code>
+  <code>Node.js</code>
+  <code>Express.js</code>
+  <code>MongoDB</code>
+  <code>Tailwind CSS</code>
 </p>
 
 </td>
@@ -141,46 +137,40 @@ A full-stack platform designed to connect donors with people who need blood or o
 
 <h3 align="center">🎵 Jhankaar</h3>
 
-<p align="center">
-  Full-Stack Web Application
-</p>
+<p align="center">Full-Stack Web Application</p>
 
 <p>
 A modern web application focused on an interactive user experience and full-stack functionality.
 </p>
 
 <p align="center">
-
-`React.js` `JavaScript`
-
-`Node.js` `Express.js` `MongoDB`
-
+  <code>React.js</code>
+  <code>JavaScript</code>
+  <code>Node.js</code>
+  <code>Express.js</code>
+  <code>MongoDB</code>
 </p>
 
 </td>
-
 </tr>
 
 <tr>
-
 <td width="50%">
 
 <h3 align="center">🏙️ Digital Nagari</h3>
 
-<p align="center">
-  Smart City Web Application
-</p>
+<p align="center">Smart City Web Application</p>
 
 <p>
 A web-based smart city platform providing digital services and information through a centralized application.
 </p>
 
 <p align="center">
-
-`HTML` `CSS` `JavaScript`
-
-`PHP` `MySQL`
-
+  <code>HTML</code>
+  <code>CSS</code>
+  <code>JavaScript</code>
+  <code>PHP</code>
+  <code>MySQL</code>
 </p>
 
 </td>
@@ -189,97 +179,102 @@ A web-based smart city platform providing digital services and information throu
 
 <h3 align="center">🎬 More Projects</h3>
 
-<p align="center">
-  Netflix • YouTube • Udemy • Games
-</p>
+<p align="center">Netflix • YouTube • Udemy • Games</p>
 
 <p>
 Various frontend projects and clones created to strengthen my JavaScript, React and UI development skills.
 </p>
 
 <p align="center">
-
-`JavaScript` `React.js`
-
-`HTML` `CSS` `Tailwind CSS`
-
+  <code>JavaScript</code>
+  <code>React.js</code>
+  <code>HTML</code>
+  <code>CSS</code>
+  <code>Tailwind CSS</code>
 </p>
 
 </td>
-
 </tr>
 </table>
 
 ---
 
-# 📊 GitHub Statistics
+## 📊 GitHub Statistics
 
 <p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Gauravsingh217&show_icons=true&theme=tokyonight&hide_border=true&border_radius=15"
+    height="180"
+    alt="GitHub Statistics"
+  />
 
-<img src="https://github-readme-stats.vercel.app/api?username=Gauravsingh217&show_icons=true&theme=tokyonight&hide_border=true&border_radius=15" height="180"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gauravsingh217&layout=compact&theme=tokyonight&hide_border=true&border_radius=15" height="180"/>
-
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gauravsingh217&layout=compact&theme=tokyonight&hide_border=true&border_radius=15"
+    height="180"
+    alt="Top Languages"
+  />
 </p>
 
 ---
 
-# 🔥 GitHub Streak
+## 🔥 GitHub Streak
 
 <p align="center">
-
-<img src="https://streak-stats.demolab.com?user=Gauravsingh217&theme=tokyonight&hide_border=true&border_radius=15" />
-
+  <img
+    src="https://streak-stats.demolab.com?user=Gauravsingh217&theme=tokyonight&hide_border=true&border_radius=15"
+    alt="GitHub Streak"
+  />
 </p>
 
 ---
 
-# 🐍 Contribution Snake
+## 🐍 Contribution Snake
 
 <p align="center">
-
-<img src="https://raw.githubusercontent.com/Gauravsingh217/Gauravsingh217/output/github-contribution-grid-snake.svg" />
-
+  <img
+    src="https://raw.githubusercontent.com/Gauravsingh217/Gauravsingh217/output/github-contribution-grid-snake.svg"
+    alt="GitHub Contribution Snake"
+  />
 </p>
 
 ---
 
-# 📈 My Developer Journey
+## 📈 My Developer Journey
 
 ```text
                     👨‍💻 MY JOURNEY
-                          │
+                          |
                           ▼
                  🌐 Web Development
-                          │
+                          |
             ┌─────────────┴─────────────┐
             ▼                           ▼
        🎨 Frontend                  ⚙️ Backend
-            │                           │
+            |                           |
      HTML • CSS • JS             Node.js • Express
-            │                           │
+            |                           |
          React.js                  REST APIs
-            │                           │
-      Tailwind CSS                     │
+            |                           |
+      Tailwind CSS                     |
             └─────────────┬─────────────┘
                           ▼
                     🗄️ Databases
-                          │
+                          |
                MySQL • MongoDB
-                          │
+                          |
                           ▼
-                    ☕ Java
-                          │
+                      ☕ Java
+                          |
                           ▼
-                    🧠 DSA
-                          │
+                      🧠 DSA
+                          |
                           ▼
                🚀 Software Developer
 ```
 
 ---
 
-# 🎯 2026 Goals
+## 🎯 2026 Goals
 
 ```text
 ☐ 🧠 Master JavaScript
@@ -296,40 +291,45 @@ Various frontend projects and clones created to strengthen my JavaScript, React 
 
 ---
 
-# 💡 What I Love Building
+## 💡 What I Love Building
 
-<div align="center">
-
-🌐 Modern Web Applications
-⚛️ React Applications
-🔐 Authentication Systems
-🔗 REST APIs
-🗄️ Database Applications
-📊 Management Systems
-📱 Responsive UI
-🚀 Full-Stack Applications
-
-</div>
+<p align="center">
+  🌐 Modern Web Applications
+  <br/>
+  ⚛️ React Applications
+  <br/>
+  🔐 Authentication Systems
+  <br/>
+  🔗 REST APIs
+  <br/>
+  🗄️ Database Applications
+  <br/>
+  📊 Management Systems
+  <br/>
+  📱 Responsive UI
+  <br/>
+  🚀 Full-Stack Applications
+</p>
 
 ---
 
-# ⚡ Current Focus
+## ⚡ Current Focus
 
 <p align="center">
 
 ```text
 React.js ⚛️
-     ↓
+    ↓
 Node.js ⚙️
-     ↓
+    ↓
 Express.js 🚀
-     ↓
+    ↓
 Databases 🗄️
-     ↓
+    ↓
 Java ☕
-     ↓
+    ↓
 DSA 🧠
-     ↓
+    ↓
 Software Engineer 💻
 ```
 
@@ -337,13 +337,11 @@ Software Engineer 💻
 
 ---
 
-# 📚 Learning Philosophy
+## 📚 Learning Philosophy
 
-<p align="center">
-
-### 💭 "Don't just learn technology. Build with it."
-
-</p>
+<h3 align="center">
+  💭 "Don't just learn technology. Build with it."
+</h3>
 
 ```text
 💡 Learn
@@ -365,16 +363,16 @@ Software Engineer 💻
 
 ---
 
-# 🤝 Connect With Me
+## 🤝 Connect With Me
 
 <p align="center">
 
 <a href="https://github.com/Gauravsingh217">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
 <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
 </p>
@@ -382,21 +380,17 @@ Software Engineer 💻
 ---
 
 <h2 align="center">
-
-🚀 Thanks for visiting my profile!
-
+  🚀 Thanks for visiting my profile!
 </h2>
 
 <p align="center">
-
-⭐ Feel free to explore my repositories
-💬 Let's connect and build something amazing
-🔥 Keep Coding • Keep Learning • Keep Growing
-
+  ⭐ Feel free to explore my repositories
+  <br/>
+  💬 Let's connect and build something amazing
+  <br/>
+  🔥 Keep Coding • Keep Learning • Keep Growing
 </p>
 
 <p align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer"/>
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" alt="Footer"/>
 </p>
